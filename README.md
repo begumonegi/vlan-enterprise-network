@@ -9,7 +9,7 @@ The goal was to design a structured, scalable network with inter-VLAN communicat
 ---
 
 ## 🏗 Network Topology
-
+![Topology](topology.png)
 - 1 × Cisco 1941 Router
 - 1 × Cisco 2960 Switch
 - 4 × End Devices (PCs)
